@@ -438,17 +438,18 @@
       430,
       593,
       768,
-      578
+      578,
+      472
     ],
     "menor_preco": 394,
-    "ultimo_preco": 578,
-    "ultima_atualizacao": "2026-11-22",
+    "ultimo_preco": 472,
+    "ultima_atualizacao": "2026-11-29",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-14T21:30:00-03:00",
-      "data_volta": "2027-03-21T06:05:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 1232
+      "data_ida": "2027-03-12T12:20:00-03:00",
+      "data_volta": "2027-03-15T08:05:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 3027
     }
   },
   "BR-PA": {
@@ -467,17 +468,18 @@
       1468,
       1575,
       2002,
-      2254
+      2254,
+      712
     ],
-    "menor_preco": 957,
-    "ultimo_preco": 2254,
-    "ultima_atualizacao": "2026-11-22",
+    "menor_preco": 712,
+    "ultimo_preco": 712,
+    "ultima_atualizacao": "2026-11-29",
     "ultima_oferta": {
-      "origem": "GIG",
-      "data_ida": "2026-11-30T06:00:00-03:00",
-      "data_volta": "2026-11-30T17:10:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 4505
+      "origem": "SDU",
+      "data_ida": "2027-03-12T17:30:00-03:00",
+      "data_volta": "2027-03-19T03:55:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 1811
     }
   },
   "BR-RO": {
@@ -516,17 +518,18 @@
       4295,
       4428,
       4712,
-      4955
+      4955,
+      3871
     ],
     "menor_preco": 3810,
-    "ultimo_preco": 4955,
-    "ultima_atualizacao": "2026-11-22",
+    "ultimo_preco": 3871,
+    "ultima_atualizacao": "2026-11-29",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-05-09T11:30:00-03:00",
-      "data_volta": "2027-05-17T23:15:00+02:00",
-      "companhia": "G3",
-      "numero_voo": 1019
+      "origem": "GIG",
+      "data_ida": "2027-04-22T16:40:00-03:00",
+      "data_volta": "2027-05-16T11:05:00+02:00",
+      "companhia": "AV",
+      "numero_voo": 146
     }
   },
   "EU-Alemanha_Frankfurt": {
@@ -542,17 +545,18 @@
       6228,
       5315,
       6116,
-      6208
+      6208,
+      6864
     ],
     "menor_preco": 4610,
-    "ultimo_preco": 6208,
-    "ultima_atualizacao": "2026-11-22",
+    "ultimo_preco": 6864,
+    "ultima_atualizacao": "2026-11-29",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-01-24T10:05:00-03:00",
-      "data_volta": "2027-02-07T19:10:00+01:00",
-      "companhia": "LA",
-      "numero_voo": 3975
+      "origem": "GIG",
+      "data_ida": "2026-12-16T20:45:00-03:00",
+      "data_volta": "2027-01-04T06:55:00+01:00",
+      "companhia": "AF",
+      "numero_voo": 485
     }
   },
   "EU-Dinamarca_Copenhague": {
