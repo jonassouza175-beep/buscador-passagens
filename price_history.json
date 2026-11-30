@@ -591,17 +591,18 @@
       2331,
       2257,
       2378,
-      2612
+      2612,
+      1732
     ],
-    "menor_preco": 2257,
-    "ultimo_preco": 2612,
-    "ultima_atualizacao": "2026-10-19",
+    "menor_preco": 1732,
+    "ultimo_preco": 1732,
+    "ultima_atualizacao": "2026-11-30",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-06-14T19:20:00-03:00",
-      "data_volta": "2027-06-30T10:30:00-05:00",
+      "data_ida": "2027-02-26T06:20:00-03:00",
+      "data_volta": "2027-03-01T13:30:00-05:00",
       "companhia": "AD",
-      "numero_voo": 2935
+      "numero_voo": 2936
     }
   },
   "BR-ES": {
@@ -622,17 +623,18 @@
       484,
       523,
       441,
-      671
+      671,
+      240
     ],
-    "menor_preco": 441,
-    "ultimo_preco": 671,
-    "ultima_atualizacao": "2026-11-23",
+    "menor_preco": 240,
+    "ultimo_preco": 240,
+    "ultima_atualizacao": "2026-11-30",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-11T07:00:00-03:00",
-      "data_volta": "2026-12-13T22:20:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3660
+      "data_ida": "2027-02-26T08:35:00-03:00",
+      "data_volta": "2027-03-01T05:40:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 1826
     }
   },
   "BR-PB": {
@@ -654,17 +656,18 @@
       1002,
       1207,
       1065,
-      1225
+      1225,
+      944
     ],
     "menor_preco": 887,
-    "ultimo_preco": 1225,
-    "ultima_atualizacao": "2026-11-23",
+    "ultimo_preco": 944,
+    "ultima_atualizacao": "2026-11-30",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-02-03T17:00:00-03:00",
-      "data_volta": "2027-02-11T16:10:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 4087
+      "data_ida": "2027-04-09T22:55:00-03:00",
+      "data_volta": "2027-04-12T03:40:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 3582
     }
   },
   "EU-Espanha_Barcelona": {
@@ -682,17 +685,18 @@
       4092,
       4177,
       5455,
-      4974
+      4974,
+      7198
     ],
     "menor_preco": 4083,
-    "ultimo_preco": 4974,
-    "ultima_atualizacao": "2026-11-23",
+    "ultimo_preco": 7198,
+    "ultima_atualizacao": "2026-11-30",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-11-30T15:35:00-03:00",
-      "data_volta": "2026-12-07T17:15:00+01:00",
-      "companhia": "AZ",
-      "numero_voo": 673
+      "data_ida": "2027-01-12T07:45:00-03:00",
+      "data_volta": "2027-02-10T13:40:00+01:00",
+      "companhia": "AV",
+      "numero_voo": 260
     }
   },
   "BR-AL": {
