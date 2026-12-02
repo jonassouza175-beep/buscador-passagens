@@ -2,7 +2,6 @@
   "BR-MA": {
     "precos_recentes": [
       791,
-      791,
       1048,
       1068,
       1017,
@@ -20,22 +19,22 @@
       974,
       1024,
       1151,
-      923
+      923,
+      599
     ],
-    "menor_preco": 727,
-    "ultimo_preco": 923,
-    "ultima_atualizacao": "2026-11-25",
+    "menor_preco": 599,
+    "ultimo_preco": 599,
+    "ultima_atualizacao": "2026-12-02",
     "ultima_oferta": {
-      "origem": "GIG",
-      "data_ida": "2027-03-11T05:25:00-03:00",
-      "data_volta": "2027-03-15T23:55:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3791
+      "origem": "SDU",
+      "data_ida": "2027-05-07T16:50:00-03:00",
+      "data_volta": "2027-05-08T17:15:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 1031
     }
   },
   "BR-PE": {
     "precos_recentes": [
-      1025,
       1025,
       1098,
       1487,
@@ -54,17 +53,18 @@
       1041,
       1034,
       940,
-      1077
+      1077,
+      611
     ],
-    "menor_preco": 778,
-    "ultimo_preco": 1077,
-    "ultima_atualizacao": "2026-11-25",
+    "menor_preco": 611,
+    "ultimo_preco": 611,
+    "ultima_atualizacao": "2026-12-02",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-02-28T10:10:00-03:00",
-      "data_volta": "2027-03-05T11:50:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3516
+      "data_ida": "2027-04-06T11:55:00-03:00",
+      "data_volta": "2027-04-10T10:05:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 2641
     }
   },
   "EU-Suica_Zurique": {
@@ -1233,11 +1233,12 @@
     "precos_recentes": [
       1363,
       1724,
-      3135
+      3135,
+      3137
     ],
     "menor_preco": 1363,
-    "ultimo_preco": 3135,
-    "ultima_atualizacao": "2026-11-25",
+    "ultimo_preco": 3137,
+    "ultima_atualizacao": "2026-12-02",
     "ultima_oferta": {
       "origem": "GIG",
       "data_ida": "2026-12-05T15:20:00-03:00",
