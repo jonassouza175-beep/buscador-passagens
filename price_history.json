@@ -858,17 +858,18 @@
       955,
       846,
       754,
-      731
+      731,
+      703
     ],
     "menor_preco": 644,
-    "ultimo_preco": 731,
-    "ultima_atualizacao": "2026-11-27",
+    "ultimo_preco": 703,
+    "ultima_atualizacao": "2026-12-04",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-02T22:55:00-03:00",
-      "data_volta": "2026-12-08T05:00:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 1898
+      "data_ida": "2027-05-11T07:45:00-03:00",
+      "data_volta": "2027-05-13T05:00:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 4720
     }
   },
   "BR-MS": {
@@ -882,17 +883,18 @@
       2019,
       1249,
       907,
-      951
+      951,
+      772
     ],
-    "menor_preco": 812,
-    "ultimo_preco": 951,
-    "ultima_atualizacao": "2026-11-27",
+    "menor_preco": 772,
+    "ultimo_preco": 772,
+    "ultima_atualizacao": "2026-12-04",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-06-15T19:55:00-03:00",
-      "data_volta": "2027-06-29T08:15:00-04:00",
-      "companhia": "LA",
-      "numero_voo": 3941
+      "data_ida": "2027-06-08T07:55:00-03:00",
+      "data_volta": "2027-06-15T11:30:00-04:00",
+      "companhia": "G3",
+      "numero_voo": 1005
     }
   },
   "BR-RN": {
@@ -914,17 +916,18 @@
       1263,
       1631,
       1347,
-      1883
+      1883,
+      920
     ],
-    "menor_preco": 959,
-    "ultimo_preco": 1883,
-    "ultima_atualizacao": "2026-11-27",
+    "menor_preco": 920,
+    "ultimo_preco": 920,
+    "ultima_atualizacao": "2026-12-04",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-07-18T18:40:00-03:00",
-      "data_volta": "2027-07-31T05:20:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3915
+      "origem": "GIG",
+      "data_ida": "2027-06-08T20:55:00-03:00",
+      "data_volta": "2027-06-12T09:55:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 4406
     }
   },
   "BR-TO": {
@@ -937,17 +940,18 @@
       938,
       1319,
       1169,
-      1242
+      1242,
+      560
     ],
-    "menor_preco": 938,
-    "ultimo_preco": 1242,
-    "ultima_atualizacao": "2026-11-20",
+    "menor_preco": 560,
+    "ultimo_preco": 560,
+    "ultima_atualizacao": "2026-12-04",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2026-12-09T15:10:00-03:00",
-      "data_volta": "2026-12-16T11:30:00-03:00",
+      "data_ida": "2027-03-05T06:00:00-03:00",
+      "data_volta": "2027-03-08T06:00:00-03:00",
       "companhia": "LA",
-      "numero_voo": 3971
+      "numero_voo": 3793
     }
   },
   "EU-Irlanda_Dublin": {
@@ -957,17 +961,18 @@
       6481,
       7830,
       5693,
-      6794
+      6794,
+      5763
     ],
     "menor_preco": 5693,
-    "ultimo_preco": 6794,
-    "ultima_atualizacao": "2026-11-06",
+    "ultimo_preco": 5763,
+    "ultima_atualizacao": "2026-12-04",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-28T18:00:00-03:00",
-      "data_volta": "2027-01-03T18:30:00Z",
-      "companhia": "BA",
-      "numero_voo": 248
+      "data_ida": "2026-12-07T17:05:00-03:00",
+      "data_volta": "2026-12-14T06:00:00Z",
+      "companhia": "G3",
+      "numero_voo": 1359
     }
   },
   "EU-RepublicaTcheca_Praga": {
