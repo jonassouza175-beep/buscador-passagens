@@ -328,17 +328,18 @@
       1329,
       1074,
       1104,
-      600
+      600,
+      800
     ],
     "menor_preco": 600,
-    "ultimo_preco": 600,
-    "ultima_atualizacao": "2026-11-28",
+    "ultimo_preco": 800,
+    "ultima_atualizacao": "2026-12-05",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-02-19T13:50:00-03:00",
-      "data_volta": "2027-02-24T03:25:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 2054
+      "data_ida": "2027-04-28T05:10:00-03:00",
+      "data_volta": "2027-05-03T09:00:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 4614
     }
   },
   "BR-RS": {
@@ -361,17 +362,18 @@
       601,
       579,
       774,
-      1128
+      1128,
+      477
     ],
     "menor_preco": 436,
-    "ultimo_preco": 1128,
-    "ultima_atualizacao": "2026-11-28",
+    "ultimo_preco": 477,
+    "ultima_atualizacao": "2026-12-05",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2026-12-29T19:00:00-03:00",
-      "data_volta": "2027-01-01T06:10:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 6051
+      "origem": "GIG",
+      "data_ida": "2027-05-07T21:25:00-03:00",
+      "data_volta": "2027-05-10T07:55:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 2070
     }
   },
   "EU-Portugal_Lisboa": {
@@ -394,17 +396,18 @@
       4231,
       4299,
       4385,
-      4687
+      4687,
+      4295
     ],
     "menor_preco": 3764,
-    "ultimo_preco": 4687,
-    "ultima_atualizacao": "2026-11-28",
+    "ultimo_preco": 4295,
+    "ultima_atualizacao": "2026-12-05",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-02T13:20:00-03:00",
-      "data_volta": "2027-03-10T09:15:00Z",
+      "data_ida": "2027-02-18T17:00:00-03:00",
+      "data_volta": "2027-03-02T09:00:00Z",
       "companhia": "AD",
-      "numero_voo": 2849
+      "numero_voo": 4087
     }
   },
   "EU-Grecia_Atenas": {
@@ -1074,17 +1077,18 @@
       5544,
       4801,
       5601,
-      6066
+      6066,
+      5770
     ],
     "menor_preco": 4561,
-    "ultimo_preco": 6066,
-    "ultima_atualizacao": "2026-11-07",
+    "ultimo_preco": 5770,
+    "ultima_atualizacao": "2026-12-05",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-21T09:40:00-03:00",
-      "data_volta": "2027-01-24T19:45:00+01:00",
-      "companhia": "AD",
-      "numero_voo": 4028
+      "data_ida": "2027-03-01T22:05:00-03:00",
+      "data_volta": "2027-03-04T13:40:00+01:00",
+      "companhia": "TP",
+      "numero_voo": 72
     }
   },
   "EU-Luxemburgo": {
