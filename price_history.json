@@ -448,11 +448,12 @@
       593,
       768,
       578,
+      472,
       472
     ],
     "menor_preco": 394,
     "ultimo_preco": 472,
-    "ultima_atualizacao": "2026-11-29",
+    "ultima_atualizacao": "2026-12-06",
     "ultima_oferta": {
       "origem": "GIG",
       "data_ida": "2027-03-12T12:20:00-03:00",
@@ -478,15 +479,16 @@
       1575,
       2002,
       2254,
+      712,
       712
     ],
     "menor_preco": 712,
     "ultimo_preco": 712,
-    "ultima_atualizacao": "2026-11-29",
+    "ultima_atualizacao": "2026-12-06",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-03-12T17:30:00-03:00",
-      "data_volta": "2027-03-19T03:55:00-03:00",
+      "data_ida": "2027-03-05T17:30:00-03:00",
+      "data_volta": "2027-03-08T05:25:00-03:00",
       "companhia": "G3",
       "numero_voo": 1811
     }
@@ -528,17 +530,18 @@
       4428,
       4712,
       4955,
-      3871
+      3871,
+      4688
     ],
     "menor_preco": 3810,
-    "ultimo_preco": 3871,
-    "ultima_atualizacao": "2026-11-29",
+    "ultimo_preco": 4688,
+    "ultima_atualizacao": "2026-12-06",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-04-22T16:40:00-03:00",
-      "data_volta": "2027-05-16T11:05:00+02:00",
-      "companhia": "AV",
-      "numero_voo": 146
+      "data_ida": "2027-05-09T21:55:00-03:00",
+      "data_volta": "2027-05-17T06:00:00+02:00",
+      "companhia": "G3",
+      "numero_voo": 706
     }
   },
   "EU-Alemanha_Frankfurt": {
