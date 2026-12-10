@@ -128,7 +128,6 @@
   "BR-AM": {
     "precos_recentes": [
       1743,
-      1743,
       1013,
       1788,
       1201,
@@ -146,17 +145,18 @@
       1606,
       1180,
       850,
-      1086
+      1086,
+      1423
     ],
     "menor_preco": 850,
-    "ultimo_preco": 1086,
-    "ultima_atualizacao": "2026-12-03",
+    "ultimo_preco": 1423,
+    "ultima_atualizacao": "2026-12-10",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-02-07T06:00:00-03:00",
-      "data_volta": "2027-02-08T08:15:00-04:00",
-      "companhia": "AD",
-      "numero_voo": 4505
+      "data_ida": "2027-05-17T07:25:00-03:00",
+      "data_volta": "2027-05-29T05:00:00-04:00",
+      "companhia": "LA",
+      "numero_voo": 3473
     }
   },
   "BR-MT": {
@@ -171,17 +171,18 @@
       1060,
       1036,
       1017,
-      764
+      764,
+      1375
     ],
     "menor_preco": 764,
-    "ultimo_preco": 764,
-    "ultima_atualizacao": "2026-12-03",
+    "ultimo_preco": 1375,
+    "ultima_atualizacao": "2026-12-10",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-03-05T17:35:00-03:00",
-      "data_volta": "2027-03-08T11:10:00-04:00",
-      "companhia": "G3",
-      "numero_voo": 1033
+      "origem": "GIG",
+      "data_ida": "2027-01-16T08:00:00-03:00",
+      "data_volta": "2027-01-18T03:30:00-04:00",
+      "companhia": "AD",
+      "numero_voo": 4028
     }
   },
   "BR-PI": {
@@ -202,17 +203,18 @@
       1116,
       1666,
       1719,
-      753
+      753,
+      1172
     ],
     "menor_preco": 753,
-    "ultimo_preco": 753,
-    "ultima_atualizacao": "2026-12-03",
+    "ultimo_preco": 1172,
+    "ultima_atualizacao": "2026-12-10",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-03-05T17:30:00-03:00",
-      "data_volta": "2027-03-08T05:20:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 1811
+      "data_ida": "2027-03-05T11:50:00-03:00",
+      "data_volta": "2027-03-08T17:55:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 3773
     }
   },
   "BR-SE": {
@@ -234,17 +236,18 @@
       2002,
       1706,
       1805,
-      933
+      933,
+      1136
     ],
     "menor_preco": 933,
-    "ultimo_preco": 933,
-    "ultima_atualizacao": "2026-12-03",
+    "ultimo_preco": 1136,
+    "ultima_atualizacao": "2026-12-10",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-05-11T08:00:00-03:00",
-      "data_volta": "2027-05-18T19:45:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 2900
+      "data_ida": "2027-03-02T12:20:00-03:00",
+      "data_volta": "2027-03-05T03:40:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 3027
     }
   },
   "EU-Austria_Viena": {
@@ -277,7 +280,6 @@
   "EU-Turquia_Istambul": {
     "precos_recentes": [
       6186,
-      6186,
       5745,
       6269,
       6180,
@@ -295,17 +297,18 @@
       6356,
       7250,
       6583,
-      5874
+      5874,
+      6245
     ],
     "menor_preco": 5174,
-    "ultimo_preco": 5874,
-    "ultima_atualizacao": "2026-12-03",
+    "ultimo_preco": 6245,
+    "ultima_atualizacao": "2026-12-10",
     "ultima_oferta": {
-      "origem": "GIG",
-      "data_ida": "2027-02-05T14:00:00-03:00",
-      "data_volta": "2027-02-22T11:10:00+03:00",
-      "companhia": "LA",
-      "numero_voo": 4663
+      "origem": "SDU",
+      "data_ida": "2027-02-07T12:35:00-03:00",
+      "data_volta": "2027-02-21T12:10:00+03:00",
+      "companhia": "AD",
+      "numero_voo": 6055
     }
   },
   "BR-CE": {
