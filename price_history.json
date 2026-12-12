@@ -313,7 +313,6 @@
   },
   "BR-CE": {
     "precos_recentes": [
-      881,
       1093,
       1422,
       1513,
@@ -332,22 +331,22 @@
       1074,
       1104,
       600,
-      800
+      800,
+      827
     ],
     "menor_preco": 600,
-    "ultimo_preco": 800,
-    "ultima_atualizacao": "2026-12-05",
+    "ultimo_preco": 827,
+    "ultima_atualizacao": "2026-12-12",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-04-28T05:10:00-03:00",
-      "data_volta": "2027-05-03T09:00:00-03:00",
+      "data_ida": "2027-03-29T23:00:00-03:00",
+      "data_volta": "2027-04-11T02:55:00-03:00",
       "companhia": "LA",
-      "numero_voo": 4614
+      "numero_voo": 4598
     }
   },
   "BR-RS": {
     "precos_recentes": [
-      492,
       607,
       650,
       840,
@@ -366,22 +365,22 @@
       579,
       774,
       1128,
-      477
+      477,
+      556
     ],
     "menor_preco": 436,
-    "ultimo_preco": 477,
-    "ultima_atualizacao": "2026-12-05",
+    "ultimo_preco": 556,
+    "ultima_atualizacao": "2026-12-12",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-05-07T21:25:00-03:00",
-      "data_volta": "2027-05-10T07:55:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 2070
+      "data_ida": "2027-03-16T07:40:00-03:00",
+      "data_volta": "2027-03-18T08:05:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 3022
     }
   },
   "EU-Portugal_Lisboa": {
     "precos_recentes": [
-      5505,
       4742,
       4501,
       4508,
@@ -400,17 +399,18 @@
       4299,
       4385,
       4687,
-      4295
+      4295,
+      4616
     ],
     "menor_preco": 3764,
-    "ultimo_preco": 4295,
-    "ultima_atualizacao": "2026-12-05",
+    "ultimo_preco": 4616,
+    "ultima_atualizacao": "2026-12-12",
     "ultima_oferta": {
-      "origem": "GIG",
-      "data_ida": "2027-02-18T17:00:00-03:00",
-      "data_volta": "2027-03-02T09:00:00Z",
+      "origem": "SDU",
+      "data_ida": "2027-03-16T10:20:00-03:00",
+      "data_volta": "2027-03-23T09:00:00Z",
       "companhia": "AD",
-      "numero_voo": 4087
+      "numero_voo": 4003
     }
   },
   "EU-Grecia_Atenas": {
@@ -1098,11 +1098,12 @@
       4801,
       5601,
       6066,
+      5770,
       5770
     ],
     "menor_preco": 4561,
     "ultimo_preco": 5770,
-    "ultima_atualizacao": "2026-12-05",
+    "ultima_atualizacao": "2026-12-12",
     "ultima_oferta": {
       "origem": "GIG",
       "data_ida": "2027-03-01T22:05:00-03:00",
