@@ -740,17 +740,18 @@
       964,
       1090,
       993,
-      993
+      993,
+      1037
     ],
     "menor_preco": 789,
-    "ultimo_preco": 993,
-    "ultima_atualizacao": "2026-12-08",
+    "ultimo_preco": 1037,
+    "ultima_atualizacao": "2026-12-15",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-05-04T11:55:00-03:00",
-      "data_volta": "2027-05-06T10:05:00-03:00",
+      "data_ida": "2027-04-14T20:40:00-03:00",
+      "data_volta": "2027-04-20T19:10:00-03:00",
       "companhia": "AD",
-      "numero_voo": 2641
+      "numero_voo": 4041
     }
   },
   "BR-GO": {
@@ -766,22 +767,22 @@
       1291,
       1522,
       768,
-      768
+      768,
+      701
     ],
-    "menor_preco": 768,
-    "ultimo_preco": 768,
-    "ultima_atualizacao": "2026-12-08",
+    "menor_preco": 701,
+    "ultimo_preco": 701,
+    "ultima_atualizacao": "2026-12-15",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-04-06T14:50:00-03:00",
-      "data_volta": "2027-04-08T15:10:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3971
+      "data_ida": "2027-03-01T20:55:00-03:00",
+      "data_volta": "2027-03-04T04:55:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 1047
     }
   },
   "BR-PR": {
     "precos_recentes": [
-      623,
       653,
       603,
       471,
@@ -800,22 +801,22 @@
       944,
       1047,
       355,
-      377
+      377,
+      398
     ],
     "menor_preco": 355,
-    "ultimo_preco": 377,
-    "ultima_atualizacao": "2026-12-08",
+    "ultimo_preco": 398,
+    "ultima_atualizacao": "2026-12-15",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-09T08:30:00-03:00",
-      "data_volta": "2027-03-10T05:35:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 2040
+      "data_ida": "2027-06-09T05:00:00-03:00",
+      "data_volta": "2027-06-11T18:20:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 4208
     }
   },
   "BR-SC": {
     "precos_recentes": [
-      392,
       551,
       848,
       589,
@@ -834,17 +835,18 @@
       550,
       633,
       495,
-      516
+      516,
+      489
     ],
     "menor_preco": 392,
-    "ultimo_preco": 516,
-    "ultima_atualizacao": "2026-12-08",
+    "ultimo_preco": 489,
+    "ultima_atualizacao": "2026-12-15",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-10T16:40:00-03:00",
-      "data_volta": "2027-03-12T06:25:00-03:00",
+      "data_ida": "2027-04-11T06:35:00-03:00",
+      "data_volta": "2027-04-26T06:55:00-03:00",
       "companhia": "G3",
-      "numero_voo": 1449
+      "numero_voo": 1381
     }
   },
   "EU-Noruega_Oslo": {
