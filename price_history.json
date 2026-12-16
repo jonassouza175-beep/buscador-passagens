@@ -1,7 +1,6 @@
 {
   "BR-MA": {
     "precos_recentes": [
-      1048,
       1068,
       1017,
       988,
@@ -20,22 +19,22 @@
       1151,
       923,
       599,
-      1589
+      1589,
+      1814
     ],
     "menor_preco": 599,
-    "ultimo_preco": 1589,
+    "ultimo_preco": 1814,
     "ultima_atualizacao": "2026-12-16",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-01-07T09:40:00-03:00",
-      "data_volta": "2027-01-09T00:10:00-03:00",
+      "data_ida": "2027-01-06T05:45:00-03:00",
+      "data_volta": "2027-01-17T04:55:00-03:00",
       "companhia": "AD",
-      "numero_voo": 4028
+      "numero_voo": 4450
     }
   },
   "BR-PE": {
     "precos_recentes": [
-      1098,
       1487,
       1299,
       1496,
@@ -54,17 +53,18 @@
       940,
       1077,
       611,
-      922
+      922,
+      917
     ],
     "menor_preco": 611,
-    "ultimo_preco": 922,
+    "ultimo_preco": 917,
     "ultima_atualizacao": "2026-12-16",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-05-01T19:00:00-03:00",
-      "data_volta": "2027-05-04T22:05:00-03:00",
+      "data_ida": "2027-05-11T05:00:00-03:00",
+      "data_volta": "2027-05-18T22:05:00-03:00",
       "companhia": "AD",
-      "numero_voo": 2652
+      "numero_voo": 2926
     }
   },
   "EU-Suica_Zurique": {
@@ -83,6 +83,7 @@
       6079,
       8313,
       6484,
+      6636,
       6636
     ],
     "menor_preco": 5363,
@@ -113,17 +114,18 @@
       5924,
       6423,
       6736,
-      8734
+      8734,
+      8780
     ],
     "menor_preco": 5581,
-    "ultimo_preco": 8734,
-    "ultima_atualizacao": "2026-11-25",
+    "ultimo_preco": 8780,
+    "ultima_atualizacao": "2026-12-16",
     "ultima_oferta": {
-      "origem": "GIG",
-      "data_ida": "2026-12-16T08:35:00-03:00",
-      "data_volta": "2027-01-14T18:05:00+01:00",
-      "companhia": "G3",
-      "numero_voo": 1373
+      "origem": "SDU",
+      "data_ida": "2027-01-16T18:30:00-03:00",
+      "data_volta": "2027-01-24T18:00:00+01:00",
+      "companhia": "AD",
+      "numero_voo": 6051
     }
   },
   "BR-AM": {
