@@ -1,7 +1,6 @@
 {
   "BR-MA": {
     "precos_recentes": [
-      791,
       1048,
       1068,
       1017,
@@ -20,22 +19,22 @@
       1024,
       1151,
       923,
-      599
+      599,
+      1589
     ],
     "menor_preco": 599,
-    "ultimo_preco": 599,
-    "ultima_atualizacao": "2026-12-02",
+    "ultimo_preco": 1589,
+    "ultima_atualizacao": "2026-12-16",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-05-07T16:50:00-03:00",
-      "data_volta": "2027-05-08T17:15:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 1031
+      "origem": "GIG",
+      "data_ida": "2027-01-07T09:40:00-03:00",
+      "data_volta": "2027-01-09T00:10:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 4028
     }
   },
   "BR-PE": {
     "precos_recentes": [
-      1025,
       1098,
       1487,
       1299,
@@ -54,17 +53,18 @@
       1034,
       940,
       1077,
-      611
+      611,
+      922
     ],
     "menor_preco": 611,
-    "ultimo_preco": 611,
-    "ultima_atualizacao": "2026-12-02",
+    "ultimo_preco": 922,
+    "ultima_atualizacao": "2026-12-16",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-04-06T11:55:00-03:00",
-      "data_volta": "2027-04-10T10:05:00-03:00",
+      "data_ida": "2027-05-01T19:00:00-03:00",
+      "data_volta": "2027-05-04T22:05:00-03:00",
       "companhia": "AD",
-      "numero_voo": 2641
+      "numero_voo": 2652
     }
   },
   "EU-Suica_Zurique": {
@@ -82,17 +82,18 @@
       6026,
       6079,
       8313,
-      6484
+      6484,
+      6636
     ],
     "menor_preco": 5363,
-    "ultimo_preco": 6484,
-    "ultima_atualizacao": "2026-11-25",
+    "ultimo_preco": 6636,
+    "ultima_atualizacao": "2026-12-16",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-08-17T14:25:00-03:00",
-      "data_volta": "2027-10-11T19:05:00+02:00",
-      "companhia": "AZ",
-      "numero_voo": 673
+      "data_ida": "2026-12-21T23:40:00-03:00",
+      "data_volta": "2027-01-21T06:30:00+01:00",
+      "companhia": "G3",
+      "numero_voo": 5018
     }
   },
   "EU-Servia_Belgrado": {
