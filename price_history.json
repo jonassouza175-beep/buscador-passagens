@@ -872,7 +872,6 @@
   },
   "BR-BA": {
     "precos_recentes": [
-      644,
       902,
       942,
       741,
@@ -891,17 +890,18 @@
       754,
       731,
       703,
-      674
+      674,
+      720
     ],
     "menor_preco": 644,
-    "ultimo_preco": 674,
-    "ultima_atualizacao": "2026-12-11",
+    "ultimo_preco": 720,
+    "ultima_atualizacao": "2026-12-18",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-09T05:40:00-03:00",
-      "data_volta": "2027-03-16T03:40:00-03:00",
+      "data_ida": "2027-03-16T06:00:00-03:00",
+      "data_volta": "2027-03-23T05:15:00-03:00",
       "companhia": "G3",
-      "numero_voo": 1375
+      "numero_voo": 2022
     }
   },
   "BR-MS": {
@@ -932,7 +932,6 @@
   },
   "BR-RN": {
     "precos_recentes": [
-      1398,
       1439,
       1369,
       1579,
@@ -951,17 +950,18 @@
       1347,
       1883,
       920,
-      1086
+      1086,
+      1301
     ],
     "menor_preco": 920,
-    "ultimo_preco": 1086,
-    "ultima_atualizacao": "2026-12-11",
+    "ultimo_preco": 1301,
+    "ultima_atualizacao": "2026-12-18",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-05-04T21:20:00-03:00",
-      "data_volta": "2027-05-08T04:45:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3002
+      "data_ida": "2027-04-01T19:00:00-03:00",
+      "data_volta": "2027-04-04T04:45:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 2652
     }
   },
   "BR-TO": {
@@ -997,17 +997,18 @@
       7830,
       5693,
       6794,
-      5763
+      5763,
+      9045
     ],
     "menor_preco": 5693,
-    "ultimo_preco": 5763,
-    "ultima_atualizacao": "2026-12-04",
+    "ultimo_preco": 9045,
+    "ultima_atualizacao": "2026-12-18",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-07T17:05:00-03:00",
-      "data_volta": "2026-12-14T06:00:00Z",
-      "companhia": "G3",
-      "numero_voo": 1359
+      "data_ida": "2027-01-16T17:40:00-03:00",
+      "data_volta": "2027-01-31T20:15:00Z",
+      "companhia": "LA",
+      "numero_voo": 781
     }
   },
   "EU-RepublicaTcheca_Praga": {
