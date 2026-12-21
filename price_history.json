@@ -651,22 +651,22 @@
       441,
       671,
       240,
-      397
+      397,
+      470
     ],
     "menor_preco": 240,
-    "ultimo_preco": 397,
-    "ultima_atualizacao": "2026-12-14",
+    "ultimo_preco": 470,
+    "ultima_atualizacao": "2026-12-21",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-05-07T07:00:00-03:00",
-      "data_volta": "2027-05-14T02:35:00-03:00",
+      "data_ida": "2027-01-09T06:35:00-03:00",
+      "data_volta": "2027-01-11T14:50:00-03:00",
       "companhia": "LA",
       "numero_voo": 3660
     }
   },
   "BR-PB": {
     "precos_recentes": [
-      1074,
       1125,
       1328,
       1245,
@@ -685,17 +685,18 @@
       1065,
       1225,
       944,
-      1684
+      1684,
+      1053
     ],
     "menor_preco": 887,
-    "ultimo_preco": 1684,
-    "ultima_atualizacao": "2026-12-14",
+    "ultimo_preco": 1053,
+    "ultima_atualizacao": "2026-12-21",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-01-09T14:45:00-03:00",
-      "data_volta": "2027-01-19T11:50:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 4205
+      "data_ida": "2027-05-01T21:40:00-03:00",
+      "data_volta": "2027-05-04T02:45:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 2082
     }
   },
   "EU-Espanha_Barcelona": {
@@ -715,17 +716,18 @@
       5455,
       4974,
       7198,
-      7500
+      7500,
+      9041
     ],
     "menor_preco": 4083,
-    "ultimo_preco": 7500,
-    "ultima_atualizacao": "2026-12-14",
+    "ultimo_preco": 9041,
+    "ultima_atualizacao": "2026-12-21",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-01-12T08:55:00-03:00",
-      "data_volta": "2027-02-10T16:45:00+01:00",
-      "companhia": "G3",
-      "numero_voo": 1009
+      "origem": "GIG",
+      "data_ida": "2027-01-13T16:50:00-03:00",
+      "data_volta": "2027-02-13T13:40:00+01:00",
+      "companhia": "AV",
+      "numero_voo": 146
     }
   },
   "BR-AL": {
@@ -1182,17 +1184,18 @@
       7612,
       6914,
       4972,
-      8335
+      8335,
+      7767
     ],
     "menor_preco": 4972,
-    "ultimo_preco": 8335,
-    "ultima_atualizacao": "2026-11-16",
+    "ultimo_preco": 7767,
+    "ultima_atualizacao": "2026-12-21",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-22T18:40:00-03:00",
-      "data_volta": "2026-12-28T18:55:00+01:00",
-      "companhia": "G3",
-      "numero_voo": 2338
+      "data_ida": "2026-12-22T20:45:00-03:00",
+      "data_volta": "2026-12-29T07:05:00+01:00",
+      "companhia": "KL",
+      "numero_voo": 706
     }
   },
   "EU-Montenegro_Podgorica": {
@@ -1271,15 +1274,16 @@
       1603,
       1791,
       2101,
-      2549
+      2549,
+      3459
     ],
     "menor_preco": 1603,
-    "ultimo_preco": 2549,
-    "ultima_atualizacao": "2026-11-23",
+    "ultimo_preco": 3459,
+    "ultima_atualizacao": "2026-12-21",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2026-12-21T17:00:00-03:00",
-      "data_volta": "2027-01-04T01:50:00-04:00",
+      "data_ida": "2026-12-22T17:00:00-03:00",
+      "data_volta": "2027-01-10T13:40:00-04:00",
       "companhia": "AD",
       "numero_voo": 4087
     }
