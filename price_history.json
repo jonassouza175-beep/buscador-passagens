@@ -1,7 +1,6 @@
 {
   "BR-MA": {
     "precos_recentes": [
-      1068,
       1017,
       988,
       1115,
@@ -20,22 +19,22 @@
       923,
       599,
       1589,
-      1814
+      1814,
+      973
     ],
     "menor_preco": 599,
-    "ultimo_preco": 1814,
-    "ultima_atualizacao": "2026-12-16",
+    "ultimo_preco": 973,
+    "ultima_atualizacao": "2026-12-23",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-01-06T05:45:00-03:00",
-      "data_volta": "2027-01-17T04:55:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 4450
+      "data_ida": "2027-09-14T15:35:00-03:00",
+      "data_volta": "2027-09-21T03:00:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 4735
     }
   },
   "BR-PE": {
     "precos_recentes": [
-      1487,
       1299,
       1496,
       778,
@@ -54,11 +53,12 @@
       1077,
       611,
       922,
-      917
+      917,
+      980
     ],
     "menor_preco": 611,
-    "ultimo_preco": 917,
-    "ultima_atualizacao": "2026-12-16",
+    "ultimo_preco": 980,
+    "ultima_atualizacao": "2026-12-23",
     "ultima_oferta": {
       "origem": "GIG",
       "data_ida": "2027-05-11T05:00:00-03:00",
@@ -115,17 +115,18 @@
       6423,
       6736,
       8734,
-      8780
+      8780,
+      8536
     ],
     "menor_preco": 5581,
-    "ultimo_preco": 8780,
-    "ultima_atualizacao": "2026-12-16",
+    "ultimo_preco": 8536,
+    "ultima_atualizacao": "2026-12-23",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-01-16T18:30:00-03:00",
-      "data_volta": "2027-01-24T18:00:00+01:00",
-      "companhia": "AD",
-      "numero_voo": 6051
+      "origem": "GIG",
+      "data_ida": "2026-12-27T20:45:00-03:00",
+      "data_volta": "2026-12-31T12:35:00+01:00",
+      "companhia": "KL",
+      "numero_voo": 706
     }
   },
   "BR-AM": {
