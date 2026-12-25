@@ -880,7 +880,6 @@
   },
   "BR-BA": {
     "precos_recentes": [
-      902,
       942,
       741,
       953,
@@ -899,17 +898,18 @@
       731,
       703,
       674,
-      720
+      720,
+      689
     ],
     "menor_preco": 644,
-    "ultimo_preco": 720,
-    "ultima_atualizacao": "2026-12-18",
+    "ultimo_preco": 689,
+    "ultima_atualizacao": "2026-12-25",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-16T06:00:00-03:00",
-      "data_volta": "2027-03-23T05:15:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 2022
+      "data_ida": "2027-04-06T07:45:00-03:00",
+      "data_volta": "2027-04-13T05:00:00-03:00",
+      "companhia": "LA",
+      "numero_voo": 4720
     }
   },
   "BR-MS": {
@@ -925,22 +925,22 @@
       907,
       951,
       772,
-      1023
+      1023,
+      1270
     ],
     "menor_preco": 772,
-    "ultimo_preco": 1023,
-    "ultima_atualizacao": "2026-12-11",
+    "ultimo_preco": 1270,
+    "ultima_atualizacao": "2026-12-25",
     "ultima_oferta": {
-      "origem": "GIG",
-      "data_ida": "2027-01-28T20:40:00-03:00",
-      "data_volta": "2027-01-30T11:10:00-04:00",
-      "companhia": "AD",
-      "numero_voo": 4041
+      "origem": "SDU",
+      "data_ida": "2027-09-14T10:10:00-03:00",
+      "data_volta": "2027-09-21T17:00:00-04:00",
+      "companhia": "LA",
+      "numero_voo": 3975
     }
   },
   "BR-RN": {
     "precos_recentes": [
-      1439,
       1369,
       1579,
       1477,
@@ -959,17 +959,18 @@
       1883,
       920,
       1086,
-      1301
+      1301,
+      1212
     ],
     "menor_preco": 920,
-    "ultimo_preco": 1301,
-    "ultima_atualizacao": "2026-12-18",
+    "ultimo_preco": 1212,
+    "ultima_atualizacao": "2026-12-25",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-04-01T19:00:00-03:00",
-      "data_volta": "2027-04-04T04:45:00-03:00",
-      "companhia": "AD",
-      "numero_voo": 2652
+      "data_ida": "2027-03-13T13:10:00-03:00",
+      "data_volta": "2027-03-23T02:45:00-03:00",
+      "companhia": "G3",
+      "numero_voo": 1966
     }
   },
   "BR-TO": {
@@ -984,17 +985,18 @@
       1169,
       1242,
       560,
-      1197
+      1197,
+      1790
     ],
     "menor_preco": 560,
-    "ultimo_preco": 1197,
-    "ultima_atualizacao": "2026-12-11",
+    "ultimo_preco": 1790,
+    "ultima_atualizacao": "2026-12-25",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2026-12-31T06:00:00-03:00",
-      "data_volta": "2027-01-07T03:45:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3793
+      "origem": "GIG",
+      "data_ida": "2026-12-30T13:20:00-03:00",
+      "data_volta": "2027-01-02T14:40:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 2849
     }
   },
   "EU-Irlanda_Dublin": {
@@ -1102,17 +1104,18 @@
   },
   "EU-Lituania_Vilnius": {
     "precos_recentes": [
-      6195
+      6195,
+      6550
     ],
     "menor_preco": 6195,
-    "ultimo_preco": 6195,
-    "ultima_atualizacao": "2026-08-14",
+    "ultimo_preco": 6550,
+    "ultima_atualizacao": "2026-12-25",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-02-10T21:00:00-03:00",
-      "data_volta": "2027-02-24T16:00:00+02:00",
-      "companhia": "AC",
-      "numero_voo": 85
+      "data_ida": "2027-03-12T20:30:00-03:00",
+      "data_volta": "2027-03-23T05:55:00+02:00",
+      "companhia": "LA",
+      "numero_voo": 1596
     }
   },
   "EU-Holanda_Amsterda": {
@@ -1229,17 +1232,18 @@
       7139,
       6329,
       6554,
-      7466
+      7466,
+      5405
     ],
     "menor_preco": 4422,
-    "ultimo_preco": 7466,
-    "ultima_atualizacao": "2026-12-11",
+    "ultimo_preco": 5405,
+    "ultima_atualizacao": "2026-12-25",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-11-01T16:35:00-03:00",
-      "data_volta": "2027-11-04T13:00:00+01:00",
+      "data_ida": "2027-03-12T09:05:00-03:00",
+      "data_volta": "2027-03-23T06:35:00+01:00",
       "companhia": "TP",
-      "numero_voo": 76
+      "numero_voo": 5890
     }
   },
   "EU-Estonia_Talin": {
