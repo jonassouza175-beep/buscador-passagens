@@ -444,7 +444,6 @@
   },
   "BR-DF": {
     "precos_recentes": [
-      677,
       544,
       646,
       567,
@@ -463,17 +462,18 @@
       472,
       472,
       585,
-      605
+      605,
+      473
     ],
     "menor_preco": 394,
-    "ultimo_preco": 605,
-    "ultima_atualizacao": "2026-12-20",
+    "ultimo_preco": 473,
+    "ultima_atualizacao": "2026-12-27",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-10T12:20:00-03:00",
-      "data_volta": "2027-03-10T21:45:00-03:00",
+      "data_ida": "2027-03-19T17:00:00-03:00",
+      "data_volta": "2027-03-21T19:30:00-03:00",
       "companhia": "LA",
-      "numero_voo": 3027
+      "numero_voo": 3731
     }
   },
   "BR-PA": {
@@ -496,17 +496,18 @@
       712,
       712,
       1394,
-      988
+      988,
+      870
     ],
     "menor_preco": 712,
-    "ultimo_preco": 988,
-    "ultima_atualizacao": "2026-12-20",
+    "ultimo_preco": 870,
+    "ultima_atualizacao": "2026-12-27",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-03-20T09:25:00-03:00",
+      "data_ida": "2027-03-20T18:05:00-03:00",
       "data_volta": "2027-03-28T04:35:00-03:00",
       "companhia": "LA",
-      "numero_voo": 3789
+      "numero_voo": 3788
     }
   },
   "BR-RO": {
@@ -528,7 +529,6 @@
   },
   "EU-Espanha_Madri": {
     "precos_recentes": [
-      4294,
       4285,
       4445,
       4341,
@@ -547,17 +547,18 @@
       3871,
       4688,
       4709,
-      4266
+      4266,
+      4383
     ],
     "menor_preco": 3810,
-    "ultimo_preco": 4266,
-    "ultima_atualizacao": "2026-12-20",
+    "ultimo_preco": 4383,
+    "ultima_atualizacao": "2026-12-27",
     "ultima_oferta": {
       "origem": "GIG",
       "data_ida": "2027-04-02T04:05:00-03:00",
       "data_volta": "2027-04-28T23:15:00+02:00",
-      "companhia": "LA",
-      "numero_voo": 3147
+      "companhia": "IB",
+      "numero_voo": 6525
     }
   },
   "EU-Alemanha_Frankfurt": {
