@@ -131,7 +131,6 @@
   },
   "BR-AM": {
     "precos_recentes": [
-      1788,
       1201,
       1294,
       1306,
@@ -150,17 +149,18 @@
       1086,
       1423,
       1263,
-      870
+      870,
+      1180
     ],
     "menor_preco": 850,
-    "ultimo_preco": 870,
-    "ultima_atualizacao": "2026-12-24",
+    "ultimo_preco": 1180,
+    "ultima_atualizacao": "2026-12-31",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-11-13T12:10:00-03:00",
-      "data_volta": "2027-11-15T00:10:00-04:00",
+      "data_ida": "2027-03-01T22:05:00-03:00",
+      "data_volta": "2027-03-04T16:50:00-04:00",
       "companhia": "LA",
-      "numero_voo": 4715
+      "numero_voo": 3890
     }
   },
   "BR-MT": {
@@ -194,7 +194,6 @@
   "BR-PI": {
     "precos_recentes": [
       1051,
-      1051,
       1150,
       1383,
       1122,
@@ -212,17 +211,18 @@
       753,
       1172,
       1916,
-      1293
+      1293,
+      1389
     ],
     "menor_preco": 753,
-    "ultimo_preco": 1293,
-    "ultima_atualizacao": "2026-12-24",
+    "ultimo_preco": 1389,
+    "ultima_atualizacao": "2026-12-31",
     "ultima_oferta": {
       "origem": "SDU",
-      "data_ida": "2027-05-07T14:50:00-03:00",
+      "data_ida": "2027-05-07T17:35:00-03:00",
       "data_volta": "2027-05-14T04:40:00-03:00",
-      "companhia": "LA",
-      "numero_voo": 3971
+      "companhia": "G3",
+      "numero_voo": 1811
     }
   },
   "BR-SE": {
@@ -288,7 +288,6 @@
   },
   "EU-Turquia_Istambul": {
     "precos_recentes": [
-      6269,
       6180,
       6051,
       5767,
@@ -307,11 +306,12 @@
       5874,
       6245,
       6053,
-      6153
+      6153,
+      5921
     ],
     "menor_preco": 5174,
-    "ultimo_preco": 6153,
-    "ultima_atualizacao": "2026-12-24",
+    "ultimo_preco": 5921,
+    "ultima_atualizacao": "2026-12-31",
     "ultima_oferta": {
       "origem": "GIG",
       "data_ida": "2027-04-16T19:00:00-03:00",
@@ -1372,17 +1372,18 @@
     "precos_recentes": [
       6864,
       6790,
-      6947
+      6947,
+      5893
     ],
-    "menor_preco": 6790,
-    "ultimo_preco": 6947,
-    "ultima_atualizacao": "2026-12-24",
+    "menor_preco": 5893,
+    "ultimo_preco": 5893,
+    "ultima_atualizacao": "2026-12-31",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-04-01T22:30:00-03:00",
-      "data_volta": "2027-04-04T08:10:00+03:00",
-      "companhia": "G3",
-      "numero_voo": 1563
+      "data_ida": "2027-03-01T16:35:00-03:00",
+      "data_volta": "2027-03-04T16:25:00+02:00",
+      "companhia": "TP",
+      "numero_voo": 74
     }
   }
 }
