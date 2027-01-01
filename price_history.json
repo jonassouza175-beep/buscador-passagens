@@ -885,7 +885,6 @@
   },
   "BR-BA": {
     "precos_recentes": [
-      942,
       741,
       953,
       674,
@@ -904,17 +903,18 @@
       703,
       674,
       720,
-      689
+      689,
+      717
     ],
     "menor_preco": 644,
-    "ultimo_preco": 689,
-    "ultima_atualizacao": "2026-12-25",
+    "ultimo_preco": 717,
+    "ultima_atualizacao": "2027-01-01",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-04-06T07:45:00-03:00",
-      "data_volta": "2027-04-13T05:00:00-03:00",
+      "data_ida": "2027-04-06T19:55:00-03:00",
+      "data_volta": "2027-04-13T03:45:00-03:00",
       "companhia": "LA",
-      "numero_voo": 4720
+      "numero_voo": 4568
     }
   },
   "BR-MS": {
@@ -931,22 +931,22 @@
       951,
       772,
       1023,
-      1270
+      1270,
+      991
     ],
     "menor_preco": 772,
-    "ultimo_preco": 1270,
-    "ultima_atualizacao": "2026-12-25",
+    "ultimo_preco": 991,
+    "ultima_atualizacao": "2027-01-01",
     "ultima_oferta": {
-      "origem": "SDU",
-      "data_ida": "2027-09-14T10:10:00-03:00",
-      "data_volta": "2027-09-21T17:00:00-04:00",
+      "origem": "GIG",
+      "data_ida": "2027-09-14T12:15:00-03:00",
+      "data_volta": "2027-09-21T20:00:00-04:00",
       "companhia": "LA",
-      "numero_voo": 3975
+      "numero_voo": 4673
     }
   },
   "BR-RN": {
     "precos_recentes": [
-      1369,
       1579,
       1477,
       1291,
@@ -965,17 +965,18 @@
       920,
       1086,
       1301,
-      1212
+      1212,
+      1108
     ],
     "menor_preco": 920,
-    "ultimo_preco": 1212,
-    "ultima_atualizacao": "2026-12-25",
+    "ultimo_preco": 1108,
+    "ultima_atualizacao": "2027-01-01",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-13T13:10:00-03:00",
-      "data_volta": "2027-03-23T02:45:00-03:00",
-      "companhia": "G3",
-      "numero_voo": 1966
+      "data_ida": "2027-05-21T05:45:00-03:00",
+      "data_volta": "2027-05-29T19:35:00-03:00",
+      "companhia": "AD",
+      "numero_voo": 4450
     }
   },
   "BR-TO": {
@@ -1013,17 +1014,18 @@
       5693,
       6794,
       5763,
-      9045
+      9045,
+      4605
     ],
-    "menor_preco": 5693,
-    "ultimo_preco": 9045,
-    "ultima_atualizacao": "2026-12-18",
+    "menor_preco": 4605,
+    "ultimo_preco": 4605,
+    "ultima_atualizacao": "2027-01-01",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-01-16T17:40:00-03:00",
-      "data_volta": "2027-01-31T20:15:00Z",
-      "companhia": "LA",
-      "numero_voo": 781
+      "data_ida": "2027-03-11T16:35:00-03:00",
+      "data_volta": "2027-03-23T16:55:00Z",
+      "companhia": "TP",
+      "numero_voo": 74
     }
   },
   "EU-RepublicaTcheca_Praga": {
@@ -1111,17 +1113,18 @@
   "EU-Lituania_Vilnius": {
     "precos_recentes": [
       6195,
-      6550
+      6550,
+      4738
     ],
-    "menor_preco": 6195,
-    "ultimo_preco": 6550,
-    "ultima_atualizacao": "2026-12-25",
+    "menor_preco": 4738,
+    "ultimo_preco": 4738,
+    "ultima_atualizacao": "2027-01-01",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-12T20:30:00-03:00",
-      "data_volta": "2027-03-23T05:55:00+02:00",
-      "companhia": "LA",
-      "numero_voo": 1596
+      "data_ida": "2027-02-24T22:00:00-03:00",
+      "data_volta": "2027-03-16T08:00:00+02:00",
+      "companhia": "TP",
+      "numero_voo": 72
     }
   },
   "EU-Holanda_Amsterda": {
@@ -1239,17 +1242,18 @@
       6329,
       6554,
       7466,
-      5405
+      5405,
+      5479
     ],
     "menor_preco": 4422,
-    "ultimo_preco": 5405,
-    "ultima_atualizacao": "2026-12-25",
+    "ultimo_preco": 5479,
+    "ultima_atualizacao": "2027-01-01",
     "ultima_oferta": {
       "origem": "GIG",
-      "data_ida": "2027-03-12T09:05:00-03:00",
-      "data_volta": "2027-03-23T06:35:00+01:00",
-      "companhia": "TP",
-      "numero_voo": 5890
+      "data_ida": "2027-04-02T16:40:00-03:00",
+      "data_volta": "2027-04-06T14:10:00+02:00",
+      "companhia": "AV",
+      "numero_voo": 146
     }
   },
   "EU-Estonia_Talin": {
